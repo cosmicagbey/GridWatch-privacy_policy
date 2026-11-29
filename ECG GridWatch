@@ -1,0 +1,70 @@
+Privacy Policy for ECG GridWatch
+
+Effective Date: November 29, 2026
+Last Updated: November 29, 2026
+App Name: ECG GridWatch (com.gridwatch.ecg)
+
+ECG GridWatch ("we", "our", or "us") is a community-powered electricity grid monitoring and fault-reporting application for Ghana. This Privacy Policy explains how we collect, use, store, and protect your information when you use the ECG GridWatch mobile application and related services.
+
+1. Information We Collect
+A. Location Information (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION)
+Foreground Location: When you grant location permission, we access your approximate or precise GPS coordinates to:
+Center the live grid map on your current area.
+Automatically identify the nearest Electricity Company of Ghana (ECG) grid zone when you submit a power status report or fault ticket.
+Allow you to save your current location locally on your device for quick monitoring.
+Saved Locations: Locations you save are stored locally on your device using an on-device database (Room). Coordinates are only sent to our servers when you actively submit a power report or fault ticket.
+We do not track your location in the background when the app is closed.
+B. User-Submitted Reports & Fault Tickets
+
+When you submit a power status update (POWER_ON / POWER_OFF) or a grid fault ticket, we collect:
+
+The reported power status, fault category, and description you provide.
+The associated grid zone, district, and coordinates of the report.
+Photos (CAMERA): If you choose to attach a photo of a grid fault (such as a damaged pole or transformer), that image is uploaded to Firebase Cloud Storage and linked to your fault ticket.
+C. Push Notification Tokens (POST_NOTIFICATIONS)
+We use Firebase Cloud Messaging (FCM) to send alerts about power restoration, scheduled ECG outages, and updates on fault tickets you submitted.
+We store your FCM device token and your subscribed grid zone topics to deliver these notifications. You can disable notifications at any time in your Android device settings.
+D. Account & Authentication Data
+To prevent spam and link fault tickets to their submitter for resolution notifications, the app uses Firebase Authentication (anonymous session IDs and/or phone number verification when enabled).
+E. Map Tiles & Network Requests (INTERNET, ACCESS_NETWORK_STATE)
+Map tiles are loaded via OpenStreetMap (osmdroid), which receives standard HTTP request metadata (such as IP address and requested tile coordinates) when rendering map views.
+2. How We Use Your Information
+
+We use the collected information strictly to:
+
+Display real-time community power status and official ECG outage schedules across Ghana.
+Aggregate crowdsourced reports to detect outages and power restoration in specific grid zones.
+Route and manage grid fault tickets with authorized ECG personnel via the GridWatch Admin Panel.
+Send relevant push notifications regarding zones you follow or tickets you submitted.
+Maintain service reliability, prevent abuse, and enforce security rules.
+
+We do not sell, rent, or trade your personal information or location data to third parties or advertisers.
+
+3. Data Storage, Security & Third-Party Services
+
+Your data is processed and stored using Google Firebase (Cloud Firestore, Firebase Cloud Storage, Firebase Authentication, and Firebase Cloud Messaging), which provides industry-standard encryption in transit (HTTPS/TLS) and at rest.
+
+Access Controls: Firestore and Storage security rules restrict write operations, enforce field validation, and limit administrative access (such as updating fault ticket statuses or publishing outage schedules) to verified ECG staff accounts.
+Retention: Crowdsourced power reports are time-weighted and used for real-time consensus. Fault tickets and associated photos are retained until resolved and archived for operational record-keeping.
+4. Your Rights & Data Deletion
+
+In accordance with applicable data protection laws, including the Ghana Data Protection Act, 2012 (Act 843):
+
+Location & Camera Permissions: You may revoke location, camera, or notification permissions at any time from your Android system settings.
+Local Data: You can delete any saved locations directly inside the Saved Locations tab or by clearing app data / uninstalling the app.
+Server Data Deletion: To request deletion of fault tickets, uploaded photos, or account data associated with your user ID, please contact us at the email below.
+5. Children's Privacy
+
+ECG GridWatch is not intended for children under the age of 13, and we do not knowingly collect personal information from children under 13.
+
+6. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated "Last Updated" date. Continued use of the app after changes are posted constitutes acceptance of the revised policy.
+
+7. Contact Us
+
+If you have any questions about this Privacy Policy or wish to exercise your data rights, please contact:
+
+Developer / Operator: Gbekonzy
+Email: kentbanks96@gmail.com
+Location: Accra, Ghana
