@@ -1,0 +1,38 @@
+# Privacy Policy — GridWatch GH
+
+**Effective Date:** November 29, 2026
+**Last Updated:** December 1, 2026
+**Package:** com.gridwatch.ecg
+
+GridWatch GH ("we", "our", or "us") is an independent, community-powered utility and civic alert application for Ghana covering electricity outages, water supply disruptions, severe weather warnings, road works, and traffic alerts.
+
+**Disclaimer:** GridWatch GH is not affiliated with, endorsed by, or representing the Electricity Company of Ghana (ECG), Ghana Water Company Limited (GWCL), or any government agency.
+
+## 1. Information We Collect
+- **Foreground Location (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION):** Used when you open the map or tap "My Location" to center the grid map, identify nearby zones, and tag the exact GPS coordinates of a fault you report. Saved locations are stored locally on your device. We do not track your location in the background.
+- **User-Submitted Reports & Fault Tickets:** When you submit a status update or fault ticket, we collect the reported status, category, description, district/zone, coordinates, and any optional photo (CAMERA) you choose to attach.
+- **Push Notification Tokens (POST_NOTIFICATIONS):** We use Firebase Cloud Messaging (FCM) to send alerts for your subscribed zones and ticket updates.
+- **Account & Authentication Data:** Used via Firebase Authentication to prevent abuse and associate fault tickets with their submitter.
+- **Map Tiles (INTERNET, ACCESS_NETWORK_STATE):** Map tiles are loaded via OpenStreetMap (osmdroid).
+
+## 2. How We Use Your Information
+- Display live community power status, planned maintenance schedules, and civic/utility alerts across Ghana.
+- Aggregate crowdsourced reports to detect outages and restoration in local zones.
+- Route and manage fault tickets with authorized GridWatch GH moderators and dispatchers.
+- Deliver push notifications for subscribed zones and ticket status changes.
+
+We do not sell, rent, or trade your personal information or location data to third parties or advertisers.
+
+## 3. Data Storage, Security & Retention
+Data is processed and stored using Google Firebase (Firestore, Cloud Storage, Authentication, and Cloud Messaging) with encryption in transit (HTTPS/TLS) and at rest.
+
+## 4. Your Rights & Data Deletion
+In accordance with the Ghana Data Protection Act, 2012 (Act 843), you may revoke permissions in Android Settings, delete saved locations in the app, or request server data deletion via our data deletion form or by emailing kentbanks96@gmail.com.
+
+## 5. Children's Privacy
+GridWatch GH is not directed at children under 13, and we do not knowingly collect personal information from children under 13.
+
+## 6. Contact Us
+**GridWatch GH Team**
+Email: kentbanks96@gmail.com
+Location: Accra, Ghana
