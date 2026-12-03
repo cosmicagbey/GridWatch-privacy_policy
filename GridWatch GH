@@ -6,7 +6,11 @@
 
 GridWatch GH ("we", "our", or "us") is an independent, community-powered utility and civic alert application for Ghana covering electricity outages, water supply disruptions, severe weather warnings, road works, and traffic alerts.
 
-**Disclaimer:** GridWatch GH is not affiliated with, endorsed by, or representing the Electricity Company of Ghana (ECG), Ghana Water Company Limited (GWCL), or any government agency.
+**DISCLAIMER & DATA SOURCES:** : GridWatch GH is an independent, community-powered application and is NOT affiliated with, endorsed by, or representing the Electricity Company of Ghana (ECG), the Ministry of Energy, or any government entity.
+
+Crowdsourced power status updates are submitted by community users. Public planned maintenance notices and utility information are sourced from official public announcements at:
+• Electricity Company of Ghana (ECG): https://www.ecg.com.gh
+• Ministry of Energy, Ghana: https://www.energymin.gov.ghGridWatch GH is not affiliated with, endorsed by, or representing the Electricity Company of Ghana (ECG), Ghana Water Company Limited (GWCL), or any government agency.
 
 ## 1. Information We Collect
 - **Foreground Location (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION):** Used when you open the map or tap "My Location" to center the grid map, identify nearby zones, and tag the exact GPS coordinates of a fault you report. Saved locations are stored locally on your device. We do not track your location in the background.
