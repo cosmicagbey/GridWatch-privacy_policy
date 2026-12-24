@@ -1,42 +1,93 @@
-# Privacy Policy — GridWatch GH
+# GridWatch GH Privacy Policy
 
-**Effective Date:** November 29, 2026
-**Last Updated:** December 1, 2026
-**Package:** com.gridwatch.ecg
+**Effective Date:** November 29, 2026  
+**Last Updated:** December 24, 2026  
+**App Name:** GridWatch GH
 
-GridWatch GH ("we", "our", or "us") is an independent, community-powered utility and civic alert application for Ghana covering electricity outages, water supply disruptions, severe weather warnings, road works, and traffic alerts.
+GridWatch GH ("we", "our", or "us") is a privately operated, crowdsourced information app for Ghana, operated by Gbekonzy Team. Users submit community reports so other users can stay informed. GridWatch GH is not owned, operated, sponsored, endorsed by, or affiliated with Electricity Company of Ghana (ECG), the Government of Ghana, any public utility, or any government agency. Reports are user-submitted community information and are not official statements from those organizations.
 
-**DISCLAIMER & DATA SOURCES:** : GridWatch GH is an independent, community-powered application and is NOT affiliated with, endorsed by, or representing the Electricity Company of Ghana (ECG), the Ministry of Energy, or any government entity.
+If we enter into an arrangement to provide data to a government body, utility, or agency in the future, we will update this policy to describe the arrangement and the information involved.
 
-Crowdsourced power status updates are submitted by community users. Public planned maintenance notices and utility information are sourced from official public announcements at:
-• Electricity Company of Ghana (ECG): https://www.ecg.com.gh
-• Ministry of Energy, Ghana: https://www.energymin.gov.ghGridWatch GH is not affiliated with, endorsed by, or representing the Electricity Company of Ghana (ECG), Ghana Water Company Limited (GWCL), or any government agency.
+---
 
 ## 1. Information We Collect
-- **Foreground Location (ACCESS_FINE_LOCATION, ACCESS_COARSE_LOCATION):** Used when you open the map or tap "My Location" to center the grid map, identify nearby zones, and tag the exact GPS coordinates of a fault you report. Saved locations are stored locally on your device. We do not track your location in the background.
-- **User-Submitted Reports & Fault Tickets:** When you submit a status update or fault ticket, we collect the reported status, category, description, district/zone, coordinates, and any optional photo (CAMERA) you choose to attach.
-- **Push Notification Tokens (POST_NOTIFICATIONS):** We use Firebase Cloud Messaging (FCM) to send alerts for your subscribed zones and ticket updates.
-- **Account & Authentication Data:** Used via Firebase Authentication to prevent abuse and associate fault tickets with their submitter.
-- **Map Tiles (INTERNET, ACCESS_NETWORK_STATE):** Map tiles are loaded via OpenStreetMap (osmdroid).
+
+### A. Location Information (`ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`)
+- **Foreground Location:** When you grant location permission, we access your approximate or precise GPS coordinates while you use relevant app features to:
+  - Center the live grid map on your current area.
+  - Set or resolve a location for a power report or fault ticket.
+- The app does **not** request background location access and does not track your location when the app is closed.
+- **Saved Locations:** Locations are stored on your device using Room. When you have a Firebase user session (including a guest session), saved-location details and coordinates are also synced to Firebase so the app can provide opted-in alerts for those zones. You can remove saved locations in the app.
+
+### B. User-Submitted Reports & Fault Tickets
+When you submit a power status update (`POWER_ON` / `POWER_OFF`) or a grid fault ticket, we collect:
+- The reported power status, fault category, and description you provide.
+- The selected coordinates and associated grid zone, district, and community details, when provided.
+- Optional notes and road-route coordinates for relevant reports.
+- **Photos:** If you choose to attach a photo, you can capture it with your device's Camera app or select an image using Android's photo picker. GridWatch does not request camera or broad storage permission. The selected photo is uploaded to Firebase Cloud Storage and linked to the report. Photos attached to reports displayed on the community map may be visible to signed-in users; private ticket photos are available to the submitting user and authorized staff.
+
+### C. Push Notification Tokens (`POST_NOTIFICATIONS`)
+- We use **Firebase Cloud Messaging (FCM)** to send alerts about community power reports, outage information shown in the app, and updates on fault tickets you submitted.
+- We store your FCM device token, alert preferences, and saved-zone subscriptions to deliver the notifications you select. You can change alert preferences in the app or disable notifications in Android settings.
+
+### D. Account & Authentication Data
+- The app uses **Firebase Authentication** for email, Google, and guest sessions. The Firebase user ID is used to associate saved locations, alert preferences, and reports with a session.
+
+Reports displayed on the community map may be visible to signed-in users, including their descriptions, selected locations, generic reporter labels, and attached photos. Private ticket details and message threads are limited to the submitting user and authorized staff.
+
+### E. Map Tiles & Network Requests (`INTERNET`, `ACCESS_NETWORK_STATE`)
+- Map tiles and place lookups use **MapTiler** and **OpenStreetMap** data. These services may receive standard request information such as your IP address, requested tile coordinates, search text, or the coordinates needed to resolve a selected report location. Android Geocoder may be used as a fallback for place suggestions.
+
+---
 
 ## 2. How We Use Your Information
-- Display live community power status, planned maintenance schedules, and civic/utility alerts across Ghana.
-- Aggregate crowdsourced reports to detect outages and restoration in local zones.
-- Route and manage fault tickets with authorized GridWatch GH moderators and dispatchers.
-- Deliver push notifications for subscribed zones and ticket status changes.
 
-We do not sell, rent, or trade your personal information or location data to third parties or advertisers.
+We use the collected information strictly to:
+1. Display crowdsourced power status reports and other community information, along with outage information shown in the app.
+2. Aggregate crowdsourced reports to detect outages and power restoration in specific grid zones.
+3. Manage user-submitted reports and tickets through GridWatch's own services and authorized review tools.
+4. Send relevant push notifications regarding zones you follow or tickets you submitted.
+5. Maintain service reliability, prevent abuse, and enforce security rules.
 
-## 3. Data Storage, Security & Retention
-Data is processed and stored using Google Firebase (Firestore, Cloud Storage, Authentication, and Cloud Messaging) with encryption in transit (HTTPS/TLS) and at rest.
+We do **not** sell, rent, or trade your personal information or location data to third parties or advertisers.
+
+---
+
+## 3. Data Storage, Security & Third-Party Services
+
+Your data is processed and stored using **Google Firebase** (Cloud Firestore, Firebase Cloud Storage, Firebase Authentication, and Firebase Cloud Messaging), which provides industry-standard encryption in transit (HTTPS/TLS) and at rest.
+
+- **Access Controls:** Firestore and Storage security rules restrict write operations, enforce field validation, and limit ticket administration to accounts authorized within GridWatch. Reports displayed on the community map may be visible to signed-in users; private ticket details and message threads are limited to the submitting user and authorized GridWatch reviewers.
+- **Retention:** Crowdsourced power reports are time-weighted and used for real-time consensus. Fault tickets and associated photos are retained until resolved and archived for operational record-keeping.
+
+---
 
 ## 4. Your Rights & Data Deletion
-In accordance with the Ghana Data Protection Act, 2012 (Act 843), you may revoke permissions in Android Settings, delete saved locations in the app, or request server data deletion via our data deletion form or by emailing kentbanks96@gmail.com.
+
+In accordance with applicable data protection laws, including the **Ghana Data Protection Act, 2012 (Act 843)**:
+- **Location & Notification Permissions:** You may revoke location or notification permissions at any time from your Android system settings.
+- **Photo Access:** GridWatch only receives the image you select through Android's photo picker and does not request camera or broad storage permission. Any camera permission needed to capture a photo is managed by the Camera app you use.
+- **Local Data:** You can delete saved locations in the **Saved** tab. Clearing app data or uninstalling removes on-device data but does not automatically delete data already submitted to Firebase.
+- **Server Data Deletion:** Use **Delete Your Data** in Settings to request deletion of server-side account data, reports, and uploaded photos, or contact us at the email below. A request is required for server-side deletion.
+
+---
 
 ## 5. Children's Privacy
-GridWatch GH is not directed at children under 13, and we do not knowingly collect personal information from children under 13.
 
-## 6. Contact Us
-**GridWatch GH Team**
-Email: kentbanks96@gmail.com
-Location: Accra, Ghana
+GridWatch GH is not intended for children under the age of 13, and we do not knowingly collect personal information from children under 13.
+
+---
+
+## 6. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated "Last Updated" date. Continued use of the app after changes are posted constitutes acceptance of the revised policy.
+
+---
+
+## 7. Contact Us
+
+If you have any questions about this Privacy Policy or wish to exercise your data rights, please contact:
+
+- **Developer / Operator:** Gbekonzy Team  
+- **Email:** `kentbanks96@gmail.com`  
+- **Location:** Accra, Ghana
